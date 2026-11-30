@@ -68,3 +68,8 @@ Kamiura, S. (2026). *Nagomi Numbers (和み数): Mathematical Harmony Across Mul
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19284055.svg)](https://doi.org/10.5281/zenodo.19284055)
 
 This DOI always resolves to the latest version. Version 4 corrects the wording of Theorems 3.5 and 3.6; all computations are unchanged.
+
+---
+
+## License
+© 2026 Shusuke Kamiura. The papers and their LaTeX sources are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), the same license as the Zenodo record.
