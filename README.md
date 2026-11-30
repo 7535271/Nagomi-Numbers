@@ -29,7 +29,7 @@ where 251 is prime.
 
 ### Key Properties
 
-1. **Shared digit sum**: Both numbers sum to 15
+1. **Shared digit sum**: The digits of both numbers sum to 15
 2. **Product digit pattern**: 753 × 5271 = 3,969,063 (only digits {0,3,6,9})
 3. **Arithmetic harmony**: All four operations are governed by the quotient 7: sum = 8 × 753, difference = 6 × 753, product = 7 × 753², quotient = 7
 4. **Digit set resonance**: The digits of the quotient 7 and the prime 251, taken together, are exactly the digits of 5271 ({1,2,5,7})
@@ -67,7 +67,7 @@ Kamiura, S. (2026). *Nagomi Numbers (和み数): Mathematical Harmony Across Mul
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19284055.svg)](https://doi.org/10.5281/zenodo.19284055)
 
-This DOI always resolves to the latest version. Version 4 corrects the wording of Theorems 3.5 and 3.6; all computations are unchanged.
+This DOI always resolves to the latest version. Version 4 corrects the wording of Theorems 3.5 and 3.6 and separates the properties that follow from the shared factorization from the digit patterns found by direct computation; all computations are unchanged.
 
 ---
 

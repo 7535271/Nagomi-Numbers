@@ -22,15 +22,15 @@
         \small \texttt{stella.753.5271@gmail.com} \\
         \small ORCID: \href{https://orcid.org/0009-0005-6449-0429}{0009-0005-6449-0429}}
 \date{26 March 2026 \\[2pt]
-      \small Revised 30 November 2026\thanks{Version 4 corrects the statements of Theorems~3.5 and~3.6 and the matching sentences in the abstract and conclusion. All computations are unchanged. Concept DOI: \href{https://doi.org/10.5281/zenodo.19284055}{10.5281/zenodo.19284055}.}}
+      \small Revised 30 November 2026\thanks{Version 4 corrects the statements of Theorems~3.5 and~3.6 and the matching sentences in the abstract and conclusion, and separates the properties that follow from the shared factorization from the digit patterns found by direct computation. All computations are unchanged. Concept DOI: \href{https://doi.org/10.5281/zenodo.19284055}{10.5281/zenodo.19284055}.}}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-We introduce the Nagomi Numbers, a pair of integers $\{753, 5271\}$ exhibiting remarkable harmonic properties rooted in their shared prime factorization structure. The name ``Nagomi'' (harmony and tranquility) is phonetically encoded in 753: \textit{na} (7), \textit{go} (5), \textit{mi} (3).
+We introduce the Nagomi Numbers, a pair of integers $\{753, 5271\}$ exhibiting remarkable harmonic properties centered on their shared prime factorization structure. The name ``Nagomi'' (harmony and tranquility) is phonetically encoded in 753: \textit{na} (7), \textit{go} (5), \textit{mi} (3).
 
-The fundamental relationship between these numbers is expressed by the exact division: $5271 \div 753 = 7$. Beyond this core property, we discover that both $753$ and $5271$ share a common factorization core involving the prime $251$: specifically, $753 = 3 \times 251$ and $5271 = 3 \times 7 \times 251$. This shared structure manifests in multiple harmonic properties: the digits of both numbers sum to $15$, their product $3{,}969{,}063$ contains only the digits $\{0, 3, 6, 9\}$, and all four arithmetic operations (sum, difference, product, quotient) are governed by the quotient $7$: the sum is $8 \times 753$, the difference $6 \times 753$, the product $7 \times 753^2$, and the quotient is $7$ itself. Furthermore, the digits of the quotient $7$ and the prime factor $251$, taken together, are exactly the digits of $5271$, each used once. These interconnected harmonic properties demonstrate how numerical beauty can manifest across multiple dimensions simultaneously.
+The fundamental relationship between these numbers is expressed by the exact division: $5271 \div 753 = 7$. Beyond this core property, we discover that both $753$ and $5271$ share a common factorization core involving the prime $251$: specifically, $753 = 3 \times 251$ and $5271 = 3 \times 7 \times 251$. Alongside this shared structure, the pair exhibits multiple harmonic properties: the digits of both numbers sum to $15$, their product $3{,}969{,}063$ contains only the digits $\{0, 3, 6, 9\}$, and all four arithmetic operations (sum, difference, product, quotient) are governed by the quotient $7$: the sum is $8 \times 753$, the difference $6 \times 753$, the product $7 \times 753^2$, and the quotient is $7$ itself. Furthermore, the digits of the quotient $7$ and the prime factor $251$, taken together, are exactly the digits of $5271$, each used once. These interconnected harmonic properties demonstrate how numerical beauty can manifest across multiple dimensions simultaneously.
 \end{abstract}
 
 \section{Introduction}
@@ -39,9 +39,9 @@ The discovery of what we call ``Nagomi Numbers'' began with a simple observation
 
 The name ``Nagomi'' comes from the Japanese concept of harmony and tranquility. Interestingly, the number $753$ itself encodes this word phonetically in Japanese: \textit{na} (7), \textit{go} (5), and \textit{mi} (3). While this linguistic connection is a charming coincidence, the true mathematical harmony of these numbers lies in their structural properties.
 
-The fundamental relationship is elegantly simple: $5271 \div 753 = 7$. However, this division is merely the surface of a deeper harmony. When we examine the prime factorization of these numbers, we find that they share a common core: $753 = 3 \times 251$ and $5271 = 3 \times 7 \times 251$, where $251$ is prime. This shared factorization structure gives rise to multiple harmonic properties that manifest across different mathematical operations and digit patterns.
+The fundamental relationship is elegantly simple: $5271 \div 753 = 7$. However, this division is merely the surface of a deeper harmony. When we examine the prime factorization of these numbers, we find that they share a common core: $753 = 3 \times 251$ and $5271 = 3 \times 7 \times 251$, where $251$ is prime. This shared factorization structure gives rise to harmonic properties across the arithmetic operations, and the digits reveal further patterns of their own.
 
-In this paper, we explore the remarkable properties of the Nagomi Numbers and demonstrate how their harmonic structure extends through all four arithmetic operations, digit compositions, and factorization patterns. We show that this harmony is not merely coincidental but emerges from the fundamental role of the primes $3, 7$, and $251$ in defining these numbers.
+In this paper, we explore the remarkable properties of the Nagomi Numbers and demonstrate how their harmonic structure extends through all four arithmetic operations, digit compositions, and factorization patterns. We show that the arithmetic harmony is no mere coincidence but follows from the fundamental role of the primes $3, 7$, and $251$ in defining these numbers, while the digit-level patterns are observed by direct computation.
 
 \section{Definition}
 
@@ -53,7 +53,7 @@ These numbers exhibit a fundamental harmonic relationship expressed through thei
 This relationship can be equivalently stated as:
 \[ 5271 = 753 \times 7 \]
 
-The harmonic properties of the Nagomi Numbers emerge from their shared prime factorization structure:
+The arithmetic properties of the Nagomi Numbers emerge from their shared prime factorization structure:
 \begin{align*}
     753 &= 3 \times 251 \\
     5271 &= 3 \times 7 \times 251
@@ -104,7 +104,7 @@ The product of the Nagomi Numbers yields a number whose digits are exclusively f
 \end{theorem}
 
 \begin{proof}
-Direct computation. The resulting digits are $\{3, 9, 6, 9, 0, 6, 3\}$.
+Direct computation. The resulting digits are $3, 9, 6, 9, 0, 6, 3$.
 \end{proof}
 
 \begin{theorem}[Arithmetic Operations Factorization]
@@ -142,7 +142,7 @@ The Nagomi Numbers demonstrate a remarkable multi-layered harmony that manifests
 The factorization structure $753 = 3 \times 251$ and $5271 = 3 \times 7 \times 251$ reveals that these numbers are built on the same core, $3 \times 251$; $5271$ carries one further factor, the quotient $7$. This shared foundation is not merely a static property but actively propagates through arithmetic operations.
 
 \subsection{Digit-Level Harmony}
-Beyond the factorization structure, the Nagomi Numbers exhibit harmony at the digit level. Both numbers sum to $15$, and their product contains only digits from $\{0, 3, 6, 9\}$---all multiples of $3$.
+Beyond the factorization structure, the Nagomi Numbers exhibit harmony at the digit level. The digits of both numbers sum to $15$, and their product contains only digits from $\{0, 3, 6, 9\}$---all multiples of $3$.
 
 \subsection{Multiple Manifestations of Unity}
 What makes the Nagomi Numbers particularly striking is how multiple forms of harmony coexist: linguistic, arithmetic, factorization, and digit patterns. Each layer reinforces the others.
