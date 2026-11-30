@@ -31,8 +31,8 @@ where 251 is prime.
 
 1. **Shared digit sum**: Both numbers sum to 15
 2. **Product digit pattern**: 753 × 5271 = 3,969,063 (only digits {0,3,6,9})
-3. **Arithmetic harmony**: All four operations (sum, difference, product, quotient) factor through 3, 7, and 251
-4. **Digit set resonance**: The quotient 7, prime 251, and 5271 all share the digit set {1,2,5,7}
+3. **Arithmetic harmony**: All four operations are governed by the quotient 7: sum = 8 × 753, difference = 6 × 753, product = 7 × 753², quotient = 7
+4. **Digit set resonance**: The digits of the quotient 7 and the prime 251, taken together, are exactly the digits of 5271 ({1,2,5,7})
 
 ---
 
@@ -41,7 +41,7 @@ where 251 is prime.
 This research was completed as a collaboration between human intuition and AI capability. The discovery began with a simple observation about 753 weeks between two dates—demonstrating that profound mathematical structures can emerge from everyday contexts.
 
 ## Authors
-- **Shusuke Kamiura** (Independent Researcher)
+- **Shusuke Kamiura** (Independent Researcher) · ORCID [0009-0005-6449-0429](https://orcid.org/0009-0005-6449-0429)
 - **Claude** (Anthropic) - English Version Assistance
 - **Le Chat** (Mistral AI) - French Version Assistance
 - **DeepSeek** (深度求索) - Chinese Version Assistance
@@ -58,9 +58,13 @@ The Nagomi Numbers exemplify how mathematical beauty manifests across multiple d
 - **[Nagomi.pdf](Nagomi.pdf)**: Complete research paper (English)
 - **[Nagomi_FR.pdf](Nagomi_FR.pdf)**: Traduction française (Français)
 - **[Nagomi_CN.pdf](Nagomi_CN.pdf)**: 中文版论文 (Chinese)
+- **[src/](src)**: LaTeX sources of all three versions
 
 ---
 
 ## Citation
-Kamiura, S., et al. (2026). *Nagomi Numbers: Mathematical Harmony Across Multiple Dimensions*. GitHub. https://github.com/7535271/Nagomi-Numbers
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19439755.svg)](https://doi.org/10.5281/zenodo.19439755)
+Kamiura, S. (2026). *Nagomi Numbers (和み数): Mathematical Harmony Across Multiple Dimensions*. Zenodo. https://doi.org/10.5281/zenodo.19284055
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19284055.svg)](https://doi.org/10.5281/zenodo.19284055)
+
+This DOI always resolves to the latest version. Version 4 corrects the wording of Theorems 3.5 and 3.6; all computations are unchanged.

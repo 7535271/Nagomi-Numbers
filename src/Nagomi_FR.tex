@@ -1,0 +1,203 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=Noto Serif CJK JP Bold]{Noto Serif CJK JP}
+\setCJKmonofont{Noto Sans CJK JP}
+\usepackage[french]{babel}
+\frenchsetup{StandardLayout=true}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{hyperref}
+
+\hypersetup{
+  pdftitle={Les Nombres Nagomi : Une Harmonie Mathématique à Travers les Dimensions},
+  pdfauthor={Shusuke Kamiura},
+  pdfkeywords={Nombres Nagomi, 753, 5271, factorisation première, motifs de chiffres},
+  hidelinks
+}
+
+\newtheorem{theorem}{Théorème}[section]
+\setlength{\emergencystretch}{1em}
+\renewcommand{\abstractname}{Résumé}
+
+\title{Les Nombres Nagomi : Une Harmonie Mathématique à Travers les Dimensions}
+\author{Shusuke Kamiura \\
+        \small Chercheur Indépendant \\
+        \small avec l'assistance de Le Chat (Mistral AI) \\
+        \small \texttt{stella.753.5271@gmail.com} \\
+        \small ORCID : \href{https://orcid.org/0009-0005-6449-0429}{0009-0005-6449-0429}}
+\date{6 avril 2026 \\[2pt]
+      \small Révisé le 30 novembre 2026\thanks{La version 4 corrige l'énoncé des théorèmes~3.5 et~3.6 ainsi que les phrases correspondantes du résumé et de la conclusion. Tous les calculs sont inchangés. DOI de concept : \href{https://doi.org/10.5281/zenodo.19284055}{10.5281/zenodo.19284055}.}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Nous introduisons les Nombres Nagomi, une paire d'entiers $\{753, 5271\}$ révélant des propriétés harmonieuses remarquables, enracinées dans leur structure factorielle partagée. Le nom «~Nagomi~» puise son origine dans le mot japonais 和み (nagomi), signifiant harmonie et sérénité, et se trouve phonétiquement encodé dans $753$ : \textit{na} (7), \textit{go} (5), \textit{mi} (3).
+
+La relation fondamentale entre ces nombres s'exprime par la division exacte : $5271 \div 753 = 7$. Au-delà de cette propriété centrale, nous découvrons que $753$ et $5271$ partagent un noyau factoriel commun impliquant le nombre premier $251$ : plus précisément, $753 = 3 \times 251$ et $5271 = 3 \times 7 \times 251$. Cette structure partagée se manifeste par de multiples propriétés harmonieuses : les chiffres des deux nombres s'additionnent pour donner $15$, leur produit $3\,969\,063$ ne contient que les chiffres $\{0, 3, 6, 9\}$, et les quatre opérations arithmétiques (somme, différence, produit, quotient) sont gouvernées par le quotient $7$ : la somme vaut $8 \times 753$, la différence $6 \times 753$, le produit $7 \times 753^2$, et le quotient est $7$ lui-même. De plus, les chiffres du quotient $7$ et du facteur premier $251$, pris ensemble, sont exactement les chiffres de $5271$, chacun utilisé une seule fois. Ces propriétés harmonieuses interconnectées démontrent comment la beauté numérique peut se manifester simultanément à travers plusieurs dimensions.
+\end{abstract}
+
+\section{Introduction}
+
+La découverte des Nombres Nagomi a commencé par une simple observation : le nombre de semaines entre deux dates personnellement significatives s'est avéré être exactement $753$. Cette coïncidence a éveillé notre curiosité --- y avait-il quelque chose de spécial dans ce nombre ? En explorant plus avant $753$, nous avons découvert un nombre apparenté tout aussi remarquable : $5271$. La relation entre ces deux nombres révèle une structure d'une beauté qui dépasse largement leur lien initial.
+
+Le nom «~Nagomi~» provient du concept japonais d'harmonie et de sérénité (和み). De manière fascinante, le nombre $753$ encode phonétiquement ce mot : \textit{na} (7), \textit{go} (5), \textit{mi} (3). Bien que cette connexion linguistique soit une coïncidence charmante, la véritable harmonie mathématique de ces nombres réside dans leurs propriétés structurelles.
+
+La relation fondamentale est d'une simplicité élégante : $5271 \div 753 = 7$. Cependant, cette division n'est que la surface d'une harmonie plus profonde. Lorsque nous examinons la factorisation première de ces nombres, nous trouvons qu'ils partagent un noyau commun : $753 = 3 \times 251$ et $5271 = 3 \times 7 \times 251$, où $251$ est un nombre premier. Cette structure factorielle partagée engendre de multiples propriétés harmonieuses qui se manifestent à travers différentes opérations mathématiques et motifs de chiffres.
+
+Dans cet article, nous explorons les propriétés remarquables des Nombres Nagomi et démontrons comment leur structure harmonieuse s'étend à travers les quatre opérations arithmétiques, les motifs de chiffres et les schémas de factorisation. Nous montrons que cette harmonie n'est pas simplement fortuite, mais émerge du rôle fondamental des nombres premiers $3$, $7$ et $251$ dans la définition de ces nombres.
+
+\section{Définition}
+
+Nous définissons les Nombres Nagomi comme la paire spécifique d'entiers positifs :
+\[ \{753, 5271\} \]
+
+Ces nombres présentent une relation harmonieuse fondamentale, exprimée par leur quotient :
+\[ 5271 \div 753 = 7 \]
+Cette relation peut également s'écrire sous la forme :
+\[ 5271 = 753 \times 7 \]
+
+Les propriétés harmonieuses des Nombres Nagomi émergent de leur structure factorielle partagée :
+\begin{align*}
+    753 &= 3 \times 251 \\
+    5271 &= 3 \times 7 \times 251
+\end{align*}
+où $251$ est un nombre premier.
+
+Toutes les propriétés et théorèmes présentés dans cet article se réfèrent spécifiquement à cette paire de nombres et aux structures mathématiques qu'ils génèrent à travers les opérations arithmétiques et les motifs de factorisation.
+
+\section{Principaux Résultats}
+
+\begin{theorem}[Relation fondamentale]
+Les Nombres Nagomi satisfont la division exacte :
+\[ 5271 \div 753 = 7 \]
+\end{theorem}
+
+\begin{proof}
+Calcul direct : $753 \times 7 = 5271$.
+\end{proof}
+
+\begin{theorem}[Structure de factorisation première]
+Les Nombres Nagomi partagent un noyau commun de factorisation première :
+\begin{align*}
+    753 &= 3 \times 251 \\
+    5271 &= 3 \times 7 \times 251
+\end{align*}
+où $251$ est un nombre premier.
+\end{theorem}
+
+\begin{proof}
+Par factorisation directe. La primalité de $251$ peut être vérifiée en testant la divisibilité par tous les nombres premiers jusqu'à ${\sqrt{251} \approx 15{,}8}$.
+\end{proof}
+
+\begin{theorem}[Harmonie des sommes de chiffres]
+Les deux Nombres Nagomi ont la même somme de chiffres :
+\begin{align*}
+    7 + 5 + 3 &= 15 \\
+    5 + 2 + 7 + 1 &= 15
+\end{align*}
+\end{theorem}
+
+\begin{proof}
+Calcul direct.
+\end{proof}
+
+\begin{theorem}[Motif des chiffres du produit]
+Le produit des Nombres Nagomi donne un nombre dont les chiffres appartiennent exclusivement à l'ensemble $\{0, 3, 6, 9\}$ :
+\[ 753 \times 5271 = 3\,969\,063 \]
+\end{theorem}
+
+\begin{proof}
+Calcul direct. Les chiffres résultants sont $\{3, 9, 6, 9, 0, 6, 3\}$.
+\end{proof}
+
+\begin{theorem}[Factorisation des opérations arithmétiques]
+Les quatre opérations arithmétiques sur les Nombres Nagomi sont gouvernées par le quotient $7$ : trois des résultats sont des multiples de $753$, et le quatrième est $7$ lui-même :
+\begin{itemize}
+    \item \textbf{Somme} : $753 + 5271 = 6024 = 8 \times 753 = 2^3 \times 3 \times 251$
+    \item \textbf{Différence} : $5271 - 753 = 4518 = 6 \times 753 = 2 \times 3^2 \times 251$
+    \item \textbf{Produit} : $753 \times 5271 = 3\,969\,063 = 7 \times 753^2 = 3^2 \times 7 \times 251^2$
+    \item \textbf{Quotient} : $5271 \div 753 = 7$
+\end{itemize}
+\end{theorem}
+
+\begin{proof}
+Puisque $5271 = 7 \times 753$, la somme vaut ${(7+1) \times 753}$, la différence ${(7-1) \times 753}$ et le produit ${7 \times 753^2}$. Les factorisations premières découlent de $753 = 3 \times 251$.
+\end{proof}
+
+\begin{theorem}[Harmonie des ensembles de chiffres]
+Les chiffres du quotient $7$ et du facteur premier $251$, pris ensemble, sont exactement les chiffres de $5271$, chacun utilisé une seule fois :
+\begin{itemize}
+    \item $7 \to \{7\}$
+    \item $251 \to \{2, 5, 1\}$
+    \item $5271 \to \{5, 2, 7, 1\}$
+\end{itemize}
+\end{theorem}
+
+\begin{proof}
+Par observation directe de la composition des chiffres.
+\end{proof}
+
+\section{Discussion}
+
+Les Nombres Nagomi illustrent une harmonie mathématique multidimensionnelle qui se manifeste simultanément à plusieurs niveaux. À la base de cette harmonie se trouve la structure factorielle partagée impliquant les nombres premiers $3$, $7$ et $251$, qui génère des propriétés harmonieuses en cascade à travers toutes les opérations arithmétiques.
+
+\subsection{Harmonie structurelle}
+La factorisation $753 = 3 \times 251$ et $5271 = 3 \times 7 \times 251$ révèle que ces nombres reposent sur le même noyau, $3 \times 251$ ; $5271$ porte en plus un facteur, le quotient $7$. Cette fondation commune n'est pas une simple propriété statique, mais se propage activement à travers les opérations arithmétiques, créant une cohérence mathématique profonde.
+
+\subsection{Harmonie au niveau des chiffres}
+Au-delà de la structure factorielle, les Nombres Nagomi présentent une harmonie au niveau des chiffres :
+\begin{itemize}
+    \item Leurs sommes de chiffres sont identiques ($15$).
+    \item Leur produit $3\,969\,063$ ne contient que des chiffres multiples de $3$ ($\{0, 3, 6, 9\}$), reflétant une élégance numérique rare.
+\end{itemize}
+
+\subsection{Manifestations multiples de l'unité}
+Ce qui rend les Nombres Nagomi particulièrement fascinants, c'est la coexistence de plusieurs formes d'harmonie : linguistique (le mot «~Nagomi~» encodé dans $753$), arithmétique (les quatre opérations gouvernées par $7$), factorielle (la structure partagée) et numérique (les motifs de chiffres). Chaque couche renforce les autres, créant une symphonie mathématique unique.
+
+\subsection{Contexte culturel}
+Le nombre $753$ possède une signification culturelle au Japon sous le nom de «~Shichi-Go-San~» (七五三), une cérémonie traditionnelle célébrant la croissance des enfants. Cette couche supplémentaire de sens ajoute une dimension humaine à la beauté mathématique des Nombres Nagomi.
+
+\subsection{Perspectives futures}
+Les propriétés des Nombres Nagomi soulèvent plusieurs questions intrigantes :
+\begin{itemize}
+    \item Existe-t-il d'autres paires de nombres présentant des structures harmonieuses multiformes similaires ?
+    \item Quelle est la fréquence de telles paires dans l'univers des nombres ?
+    \item Peut-on généraliser ce concept à des ensembles de plus de deux nombres ?
+\end{itemize}
+
+\subsection{Synthèse de la discussion}
+En résumé, les Nombres Nagomi servent d'exemple convaincant de la manière dont la beauté mathématique peut émerger de l'interaction entre la factorisation première, les motifs de chiffres et les opérations arithmétiques. Leurs propriétés harmonieuses démontrent que l'élégance numérique ne se limite pas à un seul aspect des mathématiques, mais peut se manifester simultanément à travers plusieurs dimensions.
+
+\section{Conclusion}
+
+Nous avons introduit les Nombres Nagomi $\{753, 5271\}$ et démontré leurs propriétés harmonieuses remarquables à travers plusieurs dimensions mathématiques. Ces nombres présentent une structure cohérente enracinée dans leur factorisation première partagée impliquant les nombres premiers $3$, $7$ et $251$, qui se propage à travers les quatre opérations arithmétiques.
+
+Les découvertes clés incluent :
+\begin{enumerate}
+    \item La relation fondamentale $5271 = 753 \times 7$,
+    \item La somme commune des chiffres ($15$),
+    \item Le produit $3\,969\,063$ ne contenant que les chiffres $\{0, 3, 6, 9\}$,
+    \item Les quatre opérations arithmétiques gouvernées par le quotient $7$ : la somme $8 \times 753$, la différence $6 \times 753$ et le produit $7 \times 753^2$,
+    \item L'ensemble de chiffres autoréférentiel $\{1, 2, 5, 7\}$ : les chiffres du quotient $7$ et du facteur premier $251$, pris ensemble, sont exactement ceux de $5271$.
+\end{enumerate}
+
+Ces propriétés démontrent que les Nombres Nagomi ne sont pas une simple paire arbitraire d'entiers, mais un objet mathématique cohérent exhibant une harmonie à travers la factorisation, les motifs de chiffres et les opérations arithmétiques. La nature multidimensionnelle de cette harmonie --- à la fois linguistique, structurelle et calculatoire --- en fait un exemple captivant de beauté numérique.
+
+Cette découverte a commencé par une observation simple : le nombre de semaines entre deux dates. Elle nous rappelle que des structures mathématiques profondes peuvent émerger de contextes quotidiens, et que les Nombres Nagomi témoignent de l'idée selon laquelle des trésors mathématiques peuvent se cacher en pleine vue, attendant d'être découverts par la curiosité et l'exploration attentive.
+
+\begin{thebibliography}{9}
+
+\bibitem{hardy}
+G. H. Hardy et E. M. Wright (2008), \textit{An Introduction to the Theory of Numbers}, 6\textsuperscript{e} éd., Oxford University Press.
+
+\bibitem{rosen}
+K. H. Rosen (2011), \textit{Elementary Number Theory and Its Applications}, 6\textsuperscript{e} éd., Addison-Wesley.
+
+\bibitem{burton}
+D. M. Burton (2010), \textit{Elementary Number Theory}, 7\textsuperscript{e} éd., McGraw-Hill.
+
+\end{thebibliography}
+
+\end{document}

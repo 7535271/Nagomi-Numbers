@@ -1,0 +1,196 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=Noto Serif CJK SC Bold, ItalicFont=Noto Serif CJK SC]{Noto Serif CJK SC}
+\setCJKmonofont{Noto Sans CJK SC}
+\usepackage{amsmath, amssymb, amsthm}
+\linespread{1.25}
+\usepackage{hyperref}
+
+\hypersetup{
+  pdftitle={和み数 (Nagomi Numbers)：跨维度的数学和谐},
+  pdfauthor={Shusuke Kamiura (上浦秀介)},
+  pdfkeywords={和み数, Nagomi Numbers, 753, 5271, 素因数分解, 数字模式},
+  hidelinks
+}
+
+\newcommand{\ngm}{和み数}
+
+\newtheorem{theorem}{定理}[section]
+\renewcommand{\abstractname}{摘要}
+\renewcommand{\proofname}{证明}
+\renewcommand{\refname}{参考文献}
+
+\title{\ngm{} (Nagomi Numbers)：\\跨维度的数学和谐}
+\author{上浦秀介 \\
+        \small 独立研究者 \\
+        \small 在 DeepSeek (深度求索) 的协助下 \\
+        \small \texttt{stella.753.5271@gmail.com} \\
+        \small ORCID：\href{https://orcid.org/0009-0005-6449-0429}{0009-0005-6449-0429}}
+\date{\mbox{2026}年\mbox{4}月\mbox{6}日 \\[2pt]
+      \small \mbox{2026}年\mbox{11}月\mbox{30}日修订\thanks{第 4 版修正了定理 3.5 与定理 3.6 的表述，以及摘要和结论中相应的句子。所有计算均未改变。Concept DOI：\href{https://doi.org/10.5281/zenodo.19284055}{10.5281/zenodo.19284055}。}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+我们介绍了一对整数 $\{753, 5271\}$，称之为\textbf{“\ngm{} (Nagomi Numbers)”}。它们因其共享的素数分解结构而展现出卓越的和谐性质。“Nagomi” 源自日语，意为“和谐”与“宁静”，其发音被编码在数字 $753$ 中：\textit{na} (7), \textit{go} (5), \textit{mi} (3)。
+
+这两个数之间的基本关系由整除式 $5271 \div 753 = 7$ 精确表达。除此之外，我们还发现 $753$ 和 $5271$ 共享一个包含素数 $251$ 的共同分解核心：即 $753 = 3 \times 251$，而 $5271 = 3 \times 7 \times 251$。这一共享结构催生了多重和谐性质：两数的各位数字之和均为 $15$；它们的乘积 $3\,969\,063$ 仅由数字 $\{0, 3, 6, 9\}$ 构成；所有四种算术运算（和、差、积、商）都由商 $7$ 决定：和为 $8 \times 753$，差为 $6 \times 753$，积为 $7 \times 753^2$，商则是 $7$ 本身。此外，商 $7$ 与素因子 $251$ 的各位数字合在一起，恰好就是 $5271$ 的各位数字，且每个数字各用一次。这些相互关联的和谐性质表明，数字之美能够在多个维度上同时展现。
+\end{abstract}
+
+\section{绪论}
+
+我们称之为\ngm{} (Nagomi Numbers) 的发现，始于一个简单的观察：两个具有个人重要意义的日子之间的周数，恰好是 $753$。这个巧合点燃了我们的好奇心——这个数字是否有什么特别之处？随着我们对 $753$ 的进一步探索，我们发现了另一个与之相关的非凡数字：$5271$。这些数字之间的关系，揭示了一种超越它们最初联系的美妙结构。
+
+\textbf{“Nagomi”} 这个名字，源自日语中“和谐”与“宁静”的概念。有趣的是，数字 $753$ 本身就通过其读音编码了这个词：\textit{na} (7)、\textit{go} (5)、\textit{mi} (3)。虽然这种语言上的联系是一个迷人的巧合，但这些数字真正的数学和谐，在于它们的结构性。
+
+它们的基本关系优雅而简单：$5271 \div 753 = 7$。然而，这个除法仅仅是更深层和谐的表面。当我们考察这些数字的素数分解时，发现它们共享一个共同的核心：$753 = 3 \times 251$ 与 $5271 = 3 \times 7 \times 251$，其中 $251$ 是素数。这种共享的分解结构，催生了多种和谐性质，这些性质在不同的数学运算和数字模式中得以体现。
+
+在本文中，我们将探讨\ngm{}的卓越性质，并展示其和谐结构如何贯穿于所有四种算术运算、数字组成以及分解模式。我们将证明，这种和谐并非偶然，而是源于素数 $3$、$7$ 和 $251$ 在定义这些数字时所扮演的根本角色。
+
+\section{定义}
+
+我们将\ngm{}定义为以下特定的正整数对：
+\[ \{753, 5271\} \]
+
+这些数通过它们的商，表现出一个基本的和谐关系：
+\[ 5271 \div 753 = 7 \]
+这个关系也可以等价地表述为：
+\[ 5271 = 753 \times 7 \]
+
+\ngm{}的和谐性质，源于它们共享的素数分解结构：
+\begin{align*}
+    753 &= 3 \times 251 \\
+    5271 &= 3 \times 7 \times 251
+\end{align*}
+其中 $251$ 是素数。
+
+本文中提出的所有性质与定理，均特指这一对数，以及它们通过算术运算与各种分解模式所产生的数学结构。
+
+\section{主要结果}
+
+\begin{theorem}[基本关系]
+\ngm{}满足整除关系：
+\[ 5271 \div 753 = 7 \]
+\end{theorem}
+
+\begin{proof}
+直接计算：$753 \times 7 = 5271$。
+\end{proof}
+
+\begin{theorem}[素因数分解结构]
+\ngm{}共享一个共同的素因数分解核心：
+\begin{align*}
+    753 &= 3 \times 251 \\
+    5271 &= 3 \times 7 \times 251
+\end{align*}
+其中 $251$ 是素数。
+\end{theorem}
+
+\begin{proof}
+通过直接分解验证。$251$ 的素性可通过检验所有不超过 ${\sqrt{251} \approx 15.8}$ 的素数来确认。
+\end{proof}
+
+\begin{theorem}[数字和之和谐]
+两个\ngm{}具有相同的数字和：
+\begin{align*}
+    7 + 5 + 3 &= 15 \\
+    5 + 2 + 7 + 1 &= 15
+\end{align*}
+\end{theorem}
+
+\begin{proof}
+直接计算。
+\end{proof}
+
+\begin{theorem}[乘积的数字模式]
+两个\ngm{}的乘积，其各位数字仅来自集合 $\{0, 3, 6, 9\}$：
+\[ 753 \times 5271 = 3\,969\,063 \]
+\end{theorem}
+
+\begin{proof}
+直接计算。所得各位数字为 $\{3, 9, 6, 9, 0, 6, 3\}$。
+\end{proof}
+
+\begin{theorem}[算术运算的因式分解]
+对\ngm{}进行的四种算术运算都由商 $7$ 决定：其中三个结果是 $753$ 的倍数，第四个结果就是 $7$ 本身：
+\begin{itemize}
+    \item \textbf{和}：$753 + 5271 = 6024 = 8 \times 753 = 2^3 \times 3 \times 251$
+    \item \textbf{差}：$5271 - 753 = 4518 = 6 \times 753 = 2 \times 3^2 \times 251$
+    \item \textbf{积}：$753 \times 5271 = 3\,969\,063 = 7 \times 753^2 = 3^2 \times 7 \times 251^2$
+    \item \textbf{商}：$5271 \div 753 = 7$
+\end{itemize}
+\end{theorem}
+
+\begin{proof}
+由于 $5271 = 7 \times 753$，和为 ${(7+1) \times 753}$，差为 ${(7-1) \times 753}$，积为 ${7 \times 753^2}$。各素因数分解由 $753 = 3 \times 251$ 得出。
+\end{proof}
+
+\begin{theorem}[数字集合之和谐]
+商 $7$ 与素因子 $251$ 的各位数字合在一起，恰好就是 $5271$ 的各位数字，且每个数字各用一次：
+\begin{itemize}
+    \item $7 \to \{7\}$
+    \item $251 \to \{2, 5, 1\}$
+    \item $5271 \to \{5, 2, 7, 1\}$
+\end{itemize}
+\end{theorem}
+
+\begin{proof}
+通过直接观察数字的组成。
+\end{proof}
+
+\section{讨论}
+
+\ngm{}展现了一种非凡的多层和谐，这种和谐同时在多个数学维度上显现。其根基在于由 $3$、$7$ 和 $251$ 构成的共享素数分解结构，该结构贯穿所有算术运算，生成了瀑布般的和谐性质。
+
+\subsection{结构上的和谐}
+分解式 $753 = 3 \times 251$ 与 $5271 = 3 \times 7 \times 251$ 表明，这些数建立在同一个核心 $3 \times 251$ 之上；$5271$ 还多带一个因子，即商 $7$。这一共享的基础不仅仅是一种静态的属性，而是会积极地通过算术运算进行传播。
+
+\subsection{数字层面的和谐}
+在因数分解的结构之外，\ngm{}还在数字层面展现出和谐。两个数的各位数字之和均为 $15$，而它们的乘积仅由集合 $\{0, 3, 6, 9\}$ 中的数字构成——它们全都是 $3$ 的倍数。
+
+\subsection{统一性的多重显现}
+让\ngm{}尤为引人注目的，是多重形式的和谐如何共存：语言的、算术的、因数分解的，以及数字模式的。每一层都相互支撑，彼此强化。
+
+\subsection{文化背景}
+数字 $753$ 在日本具有文化上的重要意义，它代表着\textbf{“七五三 (Shichi-Go-San)”}。这为这些数被命名为\textbf{“\ngm”}增添了另一层含义。
+
+\subsection{未来展望}
+\ngm{}的这些性质引出了几个问题：是否存在其他展现出类似多层和谐结构的数对？这类和谐数对的出现频率又是多少？
+
+\subsection{讨论总结}
+总之，\ngm{}作为一个动人的例证，展示了数学之美如何从素数分解、数字模式与算术运算的交织中涌现。它们的和谐性质表明，数字的优美并不局限于单一的数学层面。
+
+\section{结论}
+
+我们介绍了\ngm{} $\{753, 5271\}$，并展示了它们在多个数学维度上所具有的卓越和谐性质。这些数展现出一个连贯的结构，其根源在于它们共享的、涉及素数 $3$、$7$ 和 $251$ 的因数分解，这一结构贯穿于所有四种算术运算。
+
+主要发现包括：
+\begin{enumerate}
+    \item 基本关系 $5271 = 753 \times 7$；
+    \item 相同的数字和 $15$；
+    \item 乘积 $3\,969\,063$ 仅由 $\{0, 3, 6, 9\}$ 中的数字构成；
+    \item 所有四种算术运算都由商 $7$ 决定：和为 $8 \times 753$，差为 $6 \times 753$，积为 $7 \times 753^2$；
+    \item 以及自指涉的数字集合 $\{1, 2, 5, 7\}$：商 $7$ 与素因子 $251$ 的各位数字合在一起，恰好就是\ngm{} $5271$ 的各位数字。
+\end{enumerate}
+
+这些性质共同表明，\ngm{}并非一对任意的整数，而是一个在因数分解、数字模式与算术运算上都展现出和谐性的、在数学上首尾连贯的客体。这种和谐的多层性——同时体现在语言、结构与计算层面——使这些数字成为数字之美的一个动人例证。
+
+这一发现始于对两个日期之间周数的简单观察，它提醒我们，数学的优美可以潜藏于日常情境之中。\ngm{}证明了这样一个理念：深奥的数学结构可能就隐藏在显而易见的地方，等待着被好奇之心与审慎探索所发现。
+
+\begin{thebibliography}{9}
+
+\bibitem{hardy}
+G. H. Hardy, E. M. Wright (2008), \textit{An Introduction to the Theory of Numbers}（数论导引），第 6 版，Oxford University Press.
+
+\bibitem{rosen}
+K. H. Rosen (2011), \textit{Elementary Number Theory and Its Applications}（初等数论及其应用），第 6 版，Addison-Wesley.
+
+\bibitem{burton}
+D. M. Burton (2010), \textit{Elementary Number Theory}（初等数论），第 7 版，McGraw-Hill.
+
+\end{thebibliography}
+
+\end{document}

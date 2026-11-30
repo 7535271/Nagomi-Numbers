@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Nagomi Numbers (和み数): Mathematical Harmony Across Multiple Dimensions"
+version: "4"
+doi: 10.5281/zenodo.19284055
+repository-code: "https://github.com/7535271/Nagomi-Numbers"
+authors:
+  - family-names: Kamiura
+    given-names: Shusuke
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0005-6449-0429"
+keywords:
+  - Nagomi Numbers
+  - "753"
+  - "5271"
+  - prime factorization
+  - digit patterns
+preferred-citation:
+  type: article
+  title: "Nagomi Numbers (和み数): Mathematical Harmony Across Multiple Dimensions"
+  authors:
+    - family-names: Kamiura
+      given-names: Shusuke
+      orcid: "https://orcid.org/0009-0005-6449-0429"
+  year: 2026
+  doi: 10.5281/zenodo.19284055
+  publisher:
+    name: Zenodo
